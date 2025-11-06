@@ -1,0 +1,108 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+body {
+    background-color: hsl(30, 38%, 92%);
+}
+.preview-card-container {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 50px auto;
+    width: 250px;
+    border-radius: 7px;
+    overflow: hidden;
+}
+.image-container {
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    .product-img-desktop{
+        display: none;
+    }
+}
+.description-container {
+    background-color: hsl(0, 0%, 100%);
+    padding: 20px;
+}
+h4 {
+    font-family: montserrat;
+    text-transform: uppercase;
+    font-weight: 500;
+    font-size: 10px;
+    color: hsl(228, 12%, 48%);
+}
+h1 {
+    font-family: fraunces;
+    font-weight: 700;
+    font-size: large;
+    margin-top: 10px;
+    color: hsl(212, 21%, 14%);
+}
+p {
+    font-family: montserrat;
+    font-size: 12px;
+    font-weight: 500;
+    margin-top: 15px;
+    color: hsl(228, 12%, 48%);
+    line-height: 18px;
+}
+.price-list-container {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    .current {
+        font-family: fraunces;
+        font-weight: 700;
+        font-size: x-large;
+        color: hsl(158, 36%, 37%);
+    }
+    .passive {
+        font-family: montserrat;
+        text-decoration: line-through;
+        font-size: 14px;
+        font-weight: 500;
+        color: hsl(228, 12%, 48%);
+    }
+}
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    border-radius: 10px;
+    border: 1px solid hsl(158, 36%, 37%);
+    background-color: hsl(158, 36%, 37%);
+    color: white;
+    font-family: montserrat;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+@media (min-width: 768px) {
+    .preview-card-container {
+        width: 500px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .image-container {
+        .product-img-desktop{
+            display: block;
+        }
+        .product-img-mobile {
+            display: none;
+        }
+    }
+    h1{
+        font-size: xx-large;
+    }
+}
+
+/* @media (min-width: 1024px) {
+    
+} */
